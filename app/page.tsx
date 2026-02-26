@@ -14,10 +14,10 @@ export default function Home() {
       <h1 className="mt-6 text-[48px] leading-[60px] font-semibold">
         Hi From{" "}
         <span className="text-[#ff3c00]">
-          Kanyanat
+          Athiwat 
         </span>{" "}
         ,<br />
-        Interactive Designer & Fullstack
+        Interactive Designer & Fullstack 
         <br />
         Web Developer
       </h1>
